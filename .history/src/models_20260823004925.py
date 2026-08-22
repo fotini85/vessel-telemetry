@@ -1,0 +1,10 @@
+from enum import Enum
+from pydantic import BaseModel
+
+
+class KindOfMeasure(str, Enum):
+    GPS = "gps"
+    ENGINE = "engine"
+
+
+c    

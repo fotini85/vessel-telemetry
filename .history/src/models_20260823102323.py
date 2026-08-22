@@ -1,0 +1,19 @@
+from enum import Enum
+from datetime import datetime, timezone
+
+
+from pydantic import BaseModel, Field
+
+
+
+class KindOfMeasure(str, Enum):
+    GPS = "gps"
+    ENGINE = "engine"
+
+
+class GpsData(BaseModel):
+    vessel_id: str
+    lattitude: float = Field(ge=-90, le=90)
+    longitude: float = Field(ge=-180, le=180)
+    speed_knots: float = Field(ge=0)
+    
