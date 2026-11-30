@@ -5,7 +5,7 @@ from typing import Iterable, List, Sequence, Tuple
 
 
 
-class scedule:
+class Constant:
     def __init__(self, speed_knots:float) -> None:
         if speed_knots < 0: 
             raise ValueError(f"speed musst be >=0, got {speed_knots}")
@@ -15,4 +15,8 @@ class scedule:
         return self.speed_knots  
     
     def __repr__(self) -> str:
-        
+        return f"constant({self.speed_knots} kn)"
+
+
+class Schedule:
+    def __init__(self, )
