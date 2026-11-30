@@ -1,0 +1,22 @@
+import random
+from datetime import datetime
+from typing import Callable
+
+
+class GpsStream:
+    def __init__(
+        self,
+        vessel_id: str,
+        *,
+        lat: float,
+        lon: float,
+        speed_knots: float,
+        heading_deg: float,
+        now: Callable[[], datetime],
+        rng: random.Random,
+    )->None:
+       self._id = id
+       self._lat = lat
+       self._lon = lon
+       self._speed_knots = speed_knots
+       self._heading

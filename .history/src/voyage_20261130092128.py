@@ -1,0 +1,14 @@
+"""Προφίλ ταξιδιού: elapsed seconds -> εντελλόμενοι κόμβοι."""
+from bisect import bisect_right
+from typing import Iterable, List, Sequence, Tuple
+
+
+
+
+class scedule:
+    def __init__(self, speed_knots) -> None:
+        if speed_knots < 0: 
+            raise ValueError(f"speed musst be >=0, got {speed_knots}")
+        self.speed_knots = speed_knots
+
+    def __call__(self, elapsed_s: float:)    
